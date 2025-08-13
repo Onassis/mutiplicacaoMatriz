@@ -9,7 +9,8 @@ public class mutiplicaMatriz {
 				  new double[][] {
 				    new double[] {1d, 5d},
 				    new double[] {2d, 3d},
-				    new double[] {1d ,7d}
+				    new double[] {1d ,7d} 
+				    
 				  }
 				);
 
